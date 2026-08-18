@@ -1,0 +1,14 @@
+Algoritmo sin_titulo
+	Escribir "DIGITE EL VALOR NEGATIVO"
+	Leer DIGITO
+	Si DIGITO>0 Entonces
+		Escribir "SE LE PIDIO NEGATIVO, NO POSITIVO"
+	SiNo
+		Escribir "CON ESTO SE DARA UN VALOR POSITIVO Y EL DOBLE "
+		POSITIV = DIGITO*(-1)
+		DOBLE= DIGITO*(-2)
+		Escribir "ESTE SERIA EL RESULTADO " POSITIV " ESTE ES POSITIVO" 
+		Escribir "ESTE SERIA EL DOBLE " DOBLE
+	Fin Si
+	
+FinAlgoritmo
